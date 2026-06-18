@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Kanban de Produtividade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div>
+    <h1>Task<span>Flow</span></h1>
+    <p>Sistema Kanban para organizar atividades</p>
+  </div>
+
+  <button id="openModal">+ Nova Tarefa</button>
+</header>
+
+<main class="board">
+  <section class="column" data-column="todo">
+    <h2>A Fazer</h2>
+    <div class="task-list" id="todo"></div>
+  </section>
+
+  <section class="column" data-column="doing">
+    <h2>Em Andamento</h2>
+    <div class="task-list" id="doing"></div>
+  </section>
+
+  <section class="column" data-column="done">
+    <h2>Concluído</h2>
+    <div class="task-list" id="done"></div>
+  </section>
+</main>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2>Nova Tarefa</h2>
+
+    <input type="text" id="taskTitle" placeholder="Título da tarefa" />
+
+    <textarea id="taskDescription" placeholder="Descrição da tarefa"></textarea>
+
+    <select id="taskPriority">
+      <option value="baixa">Prioridade Baixa</option>
+      <option value="media">Prioridade Média</option>
+      <option value="alta">Prioridade Alta</option>
+    </select>
+
+    <input type="date" id="taskDate" />
+
+    <div class="modal-buttons">
+      <button id="closeModal">Cancelar</button>
+      <button id="addTask">Adicionar</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
